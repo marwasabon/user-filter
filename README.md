@@ -6,6 +6,8 @@ This is our first project where we will be dealing with `APIs`. `APIs` is data t
 
 1. The design must be close to `design/`. Check the `.mp4` video for expected behaviour.
 
+![design](./design/desktop.png)
+
 1. A user can search users by name, location, or city.
 
 1. A search can be case-insensitive.
