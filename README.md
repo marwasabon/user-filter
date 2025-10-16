@@ -1,6 +1,6 @@
 # API's Workout
 
-This is our first project where we will be dealing with `APIs`. `APIs` is data the are provided by other servers.
+This is our first project where we will be dealing with `APIs`. `APIs` is data that is provided by other servers.
 
 ## Project Specific Requirements: API Integration
 
