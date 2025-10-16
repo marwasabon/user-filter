@@ -8,15 +8,15 @@ This is our first project where we will be dealing with `APIs`. `APIs` is data t
 
 ![design](./design/desktop.png)
 
-1. A user can search users by name, location, or city.
+2. A user can search users by name, location, or city.
 
-1. A search can be case-insensitive.
+3. A search can be case-insensitive.
 
-1. You **must** use the **Random User Generator API** for your project.
+4. You **must** use the **Random User Generator API** for your project.
    - **API Documentation:** [https://randomuser.me/documentation#howto](https://randomuser.me/documentation#howto)
    - You are expected to fetch and display data (like user name, image, and location) from this API.
 
-1. You **must** use the native browser **`fetch` API** to make your HTTP requests.
+5. You **must** use the native browser **`fetch` API** to make your HTTP requests.
 
 ## Git Branching
 
